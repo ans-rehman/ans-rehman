@@ -57,7 +57,7 @@
 
   <!-- ── header ─────────────────────────────────────────────── -->
   <text class="hdr" x="28" y="40">GROUND STATION // DOWNLINK</text>
-  <text class="dim" x="28" y="58">frame 3541229 · decoded 2026-12-20 12:29 UTC</text>
+  <text class="dim" x="28" y="58">frame 3542141 · decoded 2026-12-20 21:41 UTC</text>
   <g transform="translate(700,28)">
     <circle cx="0" cy="7" r="4" fill="#16A34A"/>
     <text class="ok" x="12" y="12">CARRIER LOCK</text>
@@ -88,7 +88,7 @@
     <circle cx="118" cy="288" r="2.4" fill="#0891B2" stroke="none"/>
   </g>
 
-  <text class="artlit" x="58" y="372">▲ AOS 12:29:09</text>
+  <text class="artlit" x="58" y="372">▲ AOS 21:41:58</text>
   <text class="dim"    x="58" y="388">station Thuwal, SA</text>
 
   <line x1="228" y1="96" x2="228" y2="392" stroke="#E2E8F0"/>
@@ -115,19 +115,19 @@
     <text class="row accent" x="420" y="228" style="animation-delay:.55s">1</text>
 
     <text class="row key"    x="0"   y="254" style="animation-delay:.60s">COMMITS</text>
-    <text class="row accent" x="150" y="254" style="animation-delay:.60s">237</text>
+    <text class="row accent" x="150" y="254" style="animation-delay:.60s">244</text>
     <text class="row key"    x="300" y="254" style="animation-delay:.65s">FOLLOWERS</text>
     <text class="row accent" x="420" y="254" style="animation-delay:.65s">2</text>
 
     <text class="row key"  x="0"   y="280" style="animation-delay:.70s">LINES OF CODE</text>
-    <text class="row ok"   x="150" y="280" style="animation-delay:.70s">+3,591,039</text>
-    <text class="row warn" x="270" y="280" style="animation-delay:.72s">-28,107</text>
-    <text class="row val"  x="390" y="280" style="animation-delay:.74s">= 3,562,932</text>
+    <text class="row ok"   x="150" y="280" style="animation-delay:.70s">+3,594,195</text>
+    <text class="row warn" x="270" y="280" style="animation-delay:.72s">-28,151</text>
+    <text class="row val"  x="390" y="280" style="animation-delay:.74s">= 3,566,044</text>
 
     <rect x="0" y="296" width="560" height="1" fill="#E2E8F0"/>
 
     <text class="row key" x="0" y="322" style="animation-delay:.80s">INSTRUMENTS</text>
-    <text class="row val" x="150" y="322" style="animation-delay:.80s" font-size="12">Python · QML · C · Jupyter Notebook · CMake · TeX</text>
+    <text class="row val" x="150" y="322" style="animation-delay:.80s" font-size="12">Python · C · QML · Jupyter Notebook · TeX · CMake</text>
 
     <text class="row key" x="0" y="348" style="animation-delay:.86s">LINK MARGIN</text>
     <g class="row" style="animation-delay:.86s">
