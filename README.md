@@ -13,19 +13,21 @@
 
 ### About
 
+**Currently:** MS at KAUST, working on low-power wireless links (FLRC, LoRa), software-defined radio and IoT.
+
 MS student in Electrical and Computer Engineering at KAUST, Communication Theory Lab, advised by Prof. Mohamed-Slim Alouini. BSc in Electrical Engineering from UET Lahore.
 
 **LEO satellite prognostics and health management.** Built a physics-based multi-fault telemetry corpus for small satellites using MATLAB/Simulink Monte Carlo simulation, covering ADCS and EPS fault modes, plus a benchmark pipeline that runs supervised and unsupervised fault detectors against it. No public dataset of this kind existed, so the corpus itself is the contribution.
 
-**Physical-layer characterization and IoT.** Protocol design and hardware experiments with Semtech LR2021 transceivers, plus LoRaWAN deployment work. Modulation theory : GMSK, MSK, and the CPM family, worked from derivation through to simulation.
+**Low-power wireless and IoT.** Physical-layer modelling of FLRC and LoRa links on Semtech LR2021 transceivers: link simulation in Python, C++ and GNU Radio, and hardware experiments on a software-defined radio bench. Modulation theory: GMSK, MSK and the CPM family, worked from derivation through to simulation. Embedded IoT on Zephyr RTOS and LoRaWAN deployment work.
 
 Earlier: deep reinforcement learning for reconfigurable intelligent surface optimization, and embedded IoT systems in industry.
 
 ### Instruments
 
-MATLAB and Simulink (parsim, Parallel Computing Toolbox) · Python (PyTorch, scikit-learn, XGBoost, NumPy, pandas, cvxpy) · C for embedded targets · LaTeX · Git
+MATLAB and Simulink (parsim, Parallel Computing Toolbox) · Python (PyTorch, scikit-learn, XGBoost, NumPy, pandas, cvxpy) · C++ · C for embedded targets (Zephyr RTOS, nRF Connect SDK) · GNU Radio · LaTeX · Git
 
-Hardware: Semtech LR2021, LoRaWAN gateways, and the usual bring-up tooling.
+Hardware: Semtech LR2021 and LR1110, ADALM-Pluto SDRs, Nordic nRF52840 / nRF54L15, LoRaWAN gateways, and the usual bring-up tooling.
 
 ### Reach me
 
